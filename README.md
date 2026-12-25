@@ -17,10 +17,10 @@ Un site d'idées déco classées par pièce, pour les personnes qui veulent déc
 4. Ouvrir http://localhost/piece-a-vivre/
 
 ## Comptes de test
-| Rôle | Email | Mot de passe |
-|---|---|---|
-| Administrateur | admin@mundiapolis.ma| A12345678|
-| Membre |Client@mundiapolis.ma | A12345678 |
+| Rôle | Email |
+|---|---|
+| Administrateur | admin@mundiapolis.ma |
+| Membre | Client@mundiapolis.ma |
 
 ## Structure de la base de données
 - `pieces` : les pièces de la maison
@@ -44,8 +44,8 @@ Mesures mises en place : requêtes préparées, échappement des sorties avec `e
 - Inscription : `inscription.php`
 - Connexion : `connexion.php`
 - Administration : `admin.php`
+- Page d'accueil : `index.php`
 
 ### Mariem
-- Page d'accueil : `index.php`
 - Développement des autres fonctionnalités.
 - Participation à l'intégration et aux tests.
