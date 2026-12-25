@@ -1,0 +1,138 @@
+/* ----- Couleurs ----- */
+:root {
+    --fond: #ffffff; --texte: #1c1b3a; --discret: #5d5c78; --trait: #dddce8;
+    --bloc: #ffd65c; --accent: #1c1b3a; --sur-accent: #ffffff; --danger: #c2321a;
+    --titre: "Bricolage Grotesque", Bahnschrift, "Segoe UI", sans-serif;
+}
+[data-theme="sombre"] {
+    --fond: #15142c; --texte: #f3f1ff; --discret: #b3b1d0; --trait: #3a3864;
+    --accent: #ffd65c; --sur-accent: #1c1b3a; --danger: #ff9a86;
+}
+
+/* ----- Base ----- */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 1.05rem/1.6 Figtree, "Segoe UI", sans-serif; }
+main, .entete, .pied { max-width: 1240px; margin: auto; padding: 0 24px; }
+main { padding-bottom: 88px; min-height: 60vh; }
+h1, h2, .logo, .montant { font-family: var(--titre); line-height: 1.08; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); font-weight: 800; margin: 40px 0 20px; max-width: 18ch; letter-spacing: -.02em; }
+h2 { font-size: 1.7rem; margin: 64px 0 20px; }
+a { color: inherit; text-underline-offset: 3px; }
+img { display: block; width: 100%; height: auto; }
+:focus-visible { outline: 3px solid #ff5a36; outline-offset: 3px; }
+.discret { color: var(--discret); }
+.danger, .erreur { color: var(--danger); }
+
+/* ----- En-tête et pied de page ----- */
+.entete { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding-block: 20px; }
+.logo { font-size: 1.5rem; font-weight: 800; text-decoration: none; }
+.entete nav, .compte { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+.compte { margin-left: auto; }
+.entete nav a, .compte > a:not(.bouton) { text-decoration: none; padding: 6px 0; }
+.entete nav a:hover, .entete nav a[aria-current] { box-shadow: 0 3px 0 #ff5a36; }
+.lien { font: inherit; color: inherit; background: none; border: 0; padding: 6px 0; cursor: pointer; }
+.lien:hover { text-decoration: underline; }
+.lien.danger { color: var(--danger); }
+.pied { display: flex; flex-wrap: wrap; gap: 6px 28px; padding-block: 28px; border-top: 1px solid var(--trait); color: var(--discret); }
+.pied :last-child { margin-left: auto; }
+
+/* ----- La maison de l'accueil ----- */
+.accueil { display: grid; grid-template-columns: 5fr 8fr; gap: 56px; align-items: center; margin-top: 12px; }
+.accueil h1 { margin-top: 0; }
+.accueil p { max-width: 38ch; margin: 0 0 28px; font-size: 1.15rem; }
+.toit { height: 92px; background: #ff5a36; clip-path: polygon(0 100%, 14% 0, 86% 0, 100% 100%); }
+.maison ul { list-style: none; margin: 0 3%; padding: 9px; background: #1c1b3a; display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+[data-theme="sombre"] .maison ul { background: #f3f1ff; }
+.maison a { display: block; position: relative; overflow: hidden; }
+.maison img { transition: transform .35s ease-out; }
+.maison a:hover img, .maison a:focus-visible img { transform: scale(1.07); }
+.maison span { position: absolute; left: 8px; bottom: 8px; background: #fff; color: #1c1b3a; font-weight: 600; font-size: .92rem; line-height: 1.3; padding: 3px 10px; border-radius: 4px; }
+
+/* ----- Cartes ----- */
+.grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 26px; }
+.carte { text-decoration: none; }
+.carte img { border-radius: 8px 8px 0 0; }
+.carte strong { display: block; margin-top: 12px; font-size: 1.15rem; line-height: 1.3; }
+.carte:hover strong { text-decoration: underline; }
+.palette { display: flex; height: 14px; border-radius: 0 0 8px 8px; overflow: hidden; }
+.palette i { flex: 1; }
+
+/* ----- Page d'une idée ----- */
+.fiche { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: center; margin-top: 20px; }
+.fiche img { border-radius: 8px; }
+.fiche h1 { font-size: clamp(2rem, 3.6vw, 2.8rem); margin-top: 0; }
+.infos { display: grid; grid-template-columns: max-content 1fr; gap: 6px 24px; margin: 24px 0; }
+.infos dt { color: var(--discret); } .infos dd { margin: 0; font-weight: 600; }
+.nuancier { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: 3fr 2fr 1fr; gap: 10px; }
+.nuancier i { display: block; height: 84px; border-radius: 8px; border: 1px solid var(--trait); margin-bottom: 6px; }
+.colonnes { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: start; }
+.etapes { padding-left: 1.3em; margin: 0; }
+.etapes li { padding: 6px 0 6px 8px; }
+.etapes li::marker { font-family: var(--titre); font-weight: 800; color: #ff5a36; }
+.budget { background: var(--bloc); color: #1c1b3a; border-radius: 8px; padding: 28px; margin-top: 56px; }
+.budget h2 { margin: 0; }
+.montant { font-size: 2.8rem; font-weight: 800; margin: 8px 0 16px; }
+.budget select { margin-bottom: 14px; }
+.budget .bouton { color: #1c1b3a; border-color: #1c1b3a; }
+.budget .bouton:hover { background: #1c1b3a; color: #fff; }
+.avis { border-top: 1px solid var(--trait); padding: 18px 0; overflow-wrap: anywhere; }
+.avis p { margin: 6px 0; }
+
+/* ----- Formulaires ----- */
+.formulaire { max-width: 580px; }
+.formulaire label, legend { display: block; margin: 20px 0 6px; font-weight: 600; }
+label { font-weight: 600; }
+input, select, textarea { width: 100%; font: inherit; color: #1c1b3a; background: #fff; border: 1.5px solid #8583a3; border-radius: 6px; padding: 10px 12px; }
+input[type="color"] { width: 72px; height: 48px; padding: 4px; margin-right: 8px; }
+fieldset { border: 0; padding: 0; margin: 0; }
+.erreur { margin: 6px 0 0; font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 28px; }
+.bouton { display: inline-block; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; color: var(--sur-accent); background: var(--accent); border: 2px solid var(--accent); border-radius: 6px; padding: 10px 22px; }
+.bouton:hover { background: #ff5a36; border-color: #ff5a36; color: #1c1b3a; }
+.bouton.petit { padding: 5px 14px; }
+.bouton.secondaire { background: transparent; color: inherit; }
+.bouton.rouge { background: #c2321a; border-color: #c2321a; color: #fff; }
+.filtres { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr) auto; gap: 14px; align-items: end; margin-bottom: 28px; }
+.flash { padding: 14px 18px; border-radius: 6px; font-weight: 600; color: #1c1b3a; }
+.succes { background: #c5ecdc; } .echec { background: #ffd0c5; }
+
+/* ----- Tableau, pagination, séances ----- */
+.tableau { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 12px 14px 12px 0; border-bottom: 1px solid var(--trait); white-space: nowrap; }
+td .danger { margin-left: 14px; }
+.pagination { display: flex; gap: 8px; margin-top: 44px; }
+.pagination a { min-width: 44px; padding: 8px; text-align: center; text-decoration: none; border: 1.5px solid var(--trait); border-radius: 6px; }
+.pagination [aria-current] { background: var(--accent); color: var(--sur-accent); }
+.seances { padding-left: 1.6em; max-width: 760px; }
+.seances li { padding: 14px 0 14px 10px; border-top: 1px solid var(--trait); }
+.seances li::marker { font-family: var(--titre); font-weight: 800; font-size: 1.3rem; }
+.seances h3 { font-family: var(--titre); font-size: 1.3rem; margin: 0; } .seances p { margin: 4px 0; }
+code { color: var(--discret); overflow-wrap: anywhere; }
+
+/* ----- Petits écrans ----- */
+@media (max-width: 960px) {
+    .accueil, .fiche, .colonnes { grid-template-columns: 1fr; gap: 28px; }
+    .filtres, .grille { grid-template-columns: repeat(2, 1fr); }
+    .budget { margin-top: 0; }
+}
+@media (max-width: 560px) {
+    main, .entete, .pied { padding-inline: 16px; }
+    .compte { margin-left: 0; }
+    .grille, .filtres { grid-template-columns: 1fr; }
+    .maison ul { grid-template-columns: repeat(2, 1fr); }
+    .toit { height: 54px; }
+    .pied :last-child { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .maison img { transition: none; } }
+
+/* ----- Photos : même format partout, sans les déformer ----- */
+.carte img, .maison img { aspect-ratio: 4 / 3; object-fit: cover; }
+.fiche img { aspect-ratio: 3 / 2; object-fit: cover; }
+
+/* ----- Coup de cœur et case à cocher ----- */
+.carte { position: relative; }
+.coeur { position: absolute; top: 12px; left: 12px; background: #ffd65c; color: #1c1b3a; font-weight: 600; font-size: .92rem; padding: 2px 10px; border-radius: 4px; }
+.formulaire .case { display: flex; align-items: center; gap: 10px; }
+.case input { width: 20px; height: 20px; }
+.texte { max-width: 60ch; }
