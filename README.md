@@ -38,3 +38,14 @@ Mesures mises en place : requêtes préparées, échappement des sorties avec `e
 ## Tests
 `C:\xampp\php\php.exe tests\test-validation.php`
 
+## Répartition du travail
+
+### Narjis
+- Inscription : `inscription.php`
+- Connexion : `connexion.php`
+- Administration : `admin.php`
+
+### Mariem
+- Page d'accueil : `index.php`
+- Développement des autres fonctionnalités.
+- Participation à l'intégration et aux tests.
