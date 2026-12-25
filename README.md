@@ -3,7 +3,7 @@
 Un site d'idées déco classées par pièce, pour les personnes qui veulent décorer leur maison une pièce à la fois.
 
 ## Équipe
-- Mariem Ahmed Taleb et Narjes Chbira
+- Narjes chbira ; Mariem Ahmed Taleb 
 ## Fonctionnalités
 - Visiteur : voir les idées, les rechercher, les filtrer et les trier, calculer un budget, écrire un message, s'inscrire
 - Membre connecté : garder des idées dans son carnet, donner ou supprimer son avis, voir son compte
