@@ -1,4 +1,3 @@
-/* ----- Couleurs ----- */
 :root {
     --fond: #ffffff; --texte: #1c1b3a; --discret: #5d5c78; --trait: #dddce8;
     --bloc: #ffd65c; --accent: #1c1b3a; --sur-accent: #ffffff; --danger: #c2321a;
@@ -9,7 +8,6 @@
     --accent: #ffd65c; --sur-accent: #1c1b3a; --danger: #ff9a86;
 }
 
-/* ----- Base ----- */
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--fond); color: var(--texte); font: 1.05rem/1.6 Figtree, "Segoe UI", sans-serif; }
 main, .entete, .pied { max-width: 1240px; margin: auto; padding: 0 24px; }
@@ -23,7 +21,6 @@ img { display: block; width: 100%; height: auto; }
 .discret { color: var(--discret); }
 .danger, .erreur { color: var(--danger); }
 
-/* ----- En-tête et pied de page ----- */
 .entete { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding-block: 20px; }
 .logo { font-size: 1.5rem; font-weight: 800; text-decoration: none; }
 .entete nav, .compte { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
@@ -36,7 +33,6 @@ img { display: block; width: 100%; height: auto; }
 .pied { display: flex; flex-wrap: wrap; gap: 6px 28px; padding-block: 28px; border-top: 1px solid var(--trait); color: var(--discret); }
 .pied :last-child { margin-left: auto; }
 
-/* ----- La maison de l'accueil ----- */
 .accueil { display: grid; grid-template-columns: 5fr 8fr; gap: 56px; align-items: center; margin-top: 12px; }
 .accueil h1 { margin-top: 0; }
 .accueil p { max-width: 38ch; margin: 0 0 28px; font-size: 1.15rem; }
@@ -48,7 +44,6 @@ img { display: block; width: 100%; height: auto; }
 .maison a:hover img, .maison a:focus-visible img { transform: scale(1.07); }
 .maison span { position: absolute; left: 8px; bottom: 8px; background: #fff; color: #1c1b3a; font-weight: 600; font-size: .92rem; line-height: 1.3; padding: 3px 10px; border-radius: 4px; }
 
-/* ----- Cartes ----- */
 .grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 26px; }
 .carte { text-decoration: none; }
 .carte img { border-radius: 8px 8px 0 0; }
@@ -57,7 +52,6 @@ img { display: block; width: 100%; height: auto; }
 .palette { display: flex; height: 14px; border-radius: 0 0 8px 8px; overflow: hidden; }
 .palette i { flex: 1; }
 
-/* ----- Page d'une idée ----- */
 .fiche { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: center; margin-top: 20px; }
 .fiche img { border-radius: 8px; }
 .fiche h1 { font-size: clamp(2rem, 3.6vw, 2.8rem); margin-top: 0; }
@@ -78,7 +72,6 @@ img { display: block; width: 100%; height: auto; }
 .avis { border-top: 1px solid var(--trait); padding: 18px 0; overflow-wrap: anywhere; }
 .avis p { margin: 6px 0; }
 
-/* ----- Formulaires ----- */
 .formulaire { max-width: 580px; }
 .formulaire label, legend { display: block; margin: 20px 0 6px; font-weight: 600; }
 label { font-weight: 600; }
@@ -96,7 +89,6 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .flash { padding: 14px 18px; border-radius: 6px; font-weight: 600; color: #1c1b3a; }
 .succes { background: #c5ecdc; } .echec { background: #ffd0c5; }
 
-/* ----- Tableau, pagination, séances ----- */
 .tableau { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: 12px 14px 12px 0; border-bottom: 1px solid var(--trait); white-space: nowrap; }
@@ -110,7 +102,6 @@ td .danger { margin-left: 14px; }
 .seances h3 { font-family: var(--titre); font-size: 1.3rem; margin: 0; } .seances p { margin: 4px 0; }
 code { color: var(--discret); overflow-wrap: anywhere; }
 
-/* ----- Petits écrans ----- */
 @media (max-width: 960px) {
     .accueil, .fiche, .colonnes { grid-template-columns: 1fr; gap: 28px; }
     .filtres, .grille { grid-template-columns: repeat(2, 1fr); }
@@ -126,11 +117,9 @@ code { color: var(--discret); overflow-wrap: anywhere; }
 }
 @media (prefers-reduced-motion: reduce) { .maison img { transition: none; } }
 
-/* ----- Photos : même format partout, sans les déformer ----- */
 .carte img, .maison img { aspect-ratio: 4 / 3; object-fit: cover; }
 .fiche img { aspect-ratio: 3 / 2; object-fit: cover; }
 
-/* ----- Coup de cœur et case à cocher ----- */
 .carte { position: relative; }
 .coeur { position: absolute; top: 12px; left: 12px; background: #ffd65c; color: #1c1b3a; font-weight: 600; font-size: .92rem; padding: 2px 10px; border-radius: 4px; }
 .formulaire .case { display: flex; align-items: center; gap: 10px; }
