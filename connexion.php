@@ -12,7 +12,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         flash("succes", "Bonjour " . $utilisateur["nom"] . ", vous êtes connecté.");
         rediriger(estAdmin() ? "admin.php" : "carnet.php");
     }
-    // Même message dans les deux cas : on ne dit pas si l'email existe
     $erreurs["connexion"] = "Email ou mot de passe incorrect.";
 }
 
