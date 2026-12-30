@@ -10,7 +10,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     if (!$erreurs) {
         ajouterMessage($pdo, $m);
         flash("succes", "Merci, votre message est envoyé.");
-        rediriger("contact.php");   // évite un double envoi si on recharge la page
+        rediriger("contact.php");   
     }
 }
 
