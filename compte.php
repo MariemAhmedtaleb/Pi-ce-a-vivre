@@ -3,7 +3,7 @@ require_once __DIR__ . "/includes/init.php";
 
 exigerConnexion();
 $compte = trouverUtilisateurParId($pdo, monId());
-if (!$compte) {   // compte supprimé pendant la session
+if (!$compte) {   
     $_SESSION = [];
     rediriger("connexion.php");
 }
