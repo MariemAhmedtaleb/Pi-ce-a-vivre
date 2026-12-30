@@ -1,7 +1,6 @@
 <?php
 require_once __DIR__ . "/includes/init.php";
 
-// Ce que chaque séance a apporté au site
 $seances = [
     ["Du statique au dynamique", "HTML, CSS et JavaScript : thème sombre, compteur de caractères", "css/style.css, js/script.js"],
     ["Fondamentaux de PHP", "Salutation selon l'heure, calcul du budget avec imprévus", "includes/fonctions.php"],
