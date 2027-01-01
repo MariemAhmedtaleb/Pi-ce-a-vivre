@@ -42,10 +42,10 @@ Mesures mises en place : requêtes préparées, échappement des sorties avec `e
 
 ### Narjis
 - Inscription : `inscription.php`
-- Connexion : `connexion.php`
-- Administration : `admin.php`
 - Page d'accueil : `index.php`
+- Développement des autres fonctionnalités.
 
 ### Mariem
-- Développement des autres fonctionnalités.
+- Administration : `admin.php`
+- Connexion : `connexion.php`
 - Participation à l'intégration et aux tests.
